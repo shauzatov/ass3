@@ -1,0 +1,180 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+}
+h3 {
+  margin: 10px 0;
+}
+.logo img {
+    border-radius: 50%;
+    height: 50px;      
+    width: auto;        
+}
+
+.btn {
+     display: inline-block;
+    padding: 8px 12px;
+  margin-top: auto;
+  border: none;
+  background: #0077cc;
+  color: white;
+  text-decoration: none;  
+  border-radius: 4px;
+  transition: background 0.3s;
+}
+
+.btn:hover {
+  background: #005fa3;
+}
+
+button {
+  padding: 8px 12px;
+  border: none;
+  background: #0077cc;
+  color: white;
+  cursor: pointer;
+  border-radius: 4px;
+}
+button:hover {
+  background: #005fa3;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px;
+  background:  #005fa3;
+  color: #fff;
+}
+.nav-links a {
+  margin-left: 20px;
+  text-decoration: none;
+  color: #fff;
+}
+.nav-links a:hover {
+  text-decoration: underline;
+}
+
+.card-row {
+  display: flex;
+  gap: 20px;
+  padding: 20px;
+}
+.card {
+  flex: 1;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  padding: 15px;
+  text-align: center;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.card img {
+  width: 100%;
+  border-radius: 6px;
+  height: 200px;       
+  object-fit: cover; 
+}
+.card:hover {
+  transform: scale(1.05);
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+.grid-layout {
+  display: grid;
+  grid-template-areas:
+    "header header"
+    "sidebar main"
+    "footer footer";
+  grid-template-columns: 200px 1fr;
+  grid-template-rows: 60px 300px 60px;
+  gap: 10px;
+  margin: 20px;
+}
+.grid-header { grid-area: header; background: #0077cc; color: white; display:flex;align-items:center;justify-content:center;}
+.grid-sidebar { grid-area: sidebar; background: #f4f4f4; padding: 10px;}
+.grid-main { grid-area: main; background: #fafafa; padding: 10px;}
+.grid-footer { grid-area: footer; background: #222; color: white; display:flex;align-items:center;justify-content:center;}
+
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 15px;
+  padding: 20px;
+}
+
+.gallery-item {
+  position: relative;
+  overflow: hidden; 
+  border-radius: 6px;
+}
+
+.gallery-item img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  display: block;
+  border-radius: 6px;
+}
+
+.gallery-item .caption {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background: rgba(0,0,0,0.6);
+  color: #fff;
+  padding: 10px;
+  text-align: center;
+  opacity: 0;             
+  transition: opacity 0.3s;
+  border-radius: 0 0 6px 6px;
+}
+
+.gallery-item:hover .caption {
+  opacity: 1;            
+}
+
+.portfolio {
+  margin: 20px;
+  border: 1px solid #ddd;
+}
+.portfolio-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #444;
+  color: white;
+  padding: 15px;
+}
+.portfolio-main {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 20px;
+  padding: 20px;
+}
+.project-card {
+  display: flex;
+  flex-direction: column;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  padding: 15px;
+  margin-bottom: 15px;
+}
+.project-card button {
+  align-self: flex-start;
+  margin-top: auto;
+}
+.portfolio-sidebar {
+  background: #f9f9f9;
+  padding: 15px;
+  border-radius: 6px;
+}
+.portfolio-footer {
+  text-align: center;
+  background: #222;
+  color: white;
+  padding: 10px;
+}
